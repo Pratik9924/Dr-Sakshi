@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-rubik: var(--font-rubik), "Rubik", sans-serif;
+  --font-jakarta: var(--font-plus-jakarta-sans), "Plus Jakarta Sans", sans-serif;
+  --font-dm-sans: var(--font-dm-sans), "DM Sans", sans-serif;
+  --font-instrument: var(--font-instrument-sans), "Instrument Sans", sans-serif;
+  --font-wix: var(--font-wix-madefor-display), "Wix Madefor Display", sans-serif;
+  --font-red-hat: var(--font-red-hat-display), "Red Hat Display", sans-serif;
+
+  --color-brand: #71513d;
+  --color-brand-dark: #543927;
+  --color-brand-input: #88644e;
+  --color-cream: #fff9f2;
+  --color-cream-btn: #f7e9d8;
+  --color-ink: #191b24;
+  --color-ink-alt: #191b23;
+  --color-muted: #424655;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+  background-color: #ffffff;
+}
+
+.material-symbols-outlined {
+  font-family: "Material Symbols Outlined";
+  font-weight: normal;
+  font-style: normal;
+  display: inline-block;
+  line-height: 1;
+  text-transform: none;
+  letter-spacing: normal;
+  word-wrap: normal;
+  white-space: nowrap;
+  direction: ltr;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  -moz-osx-font-smoothing: grayscale;
+  font-feature-settings: "liga";
+}
+
+.material-icon-filled {
+  font-variation-settings: "FILL" 1, "wght" 500, "GRAD" 0, "opsz" 40;
+}
+
+.material-icon-arrow {
+  font-variation-settings: "FILL" 0, "wght" 500, "GRAD" 0, "opsz" 24;
+}
